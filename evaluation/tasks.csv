@@ -1,0 +1,31 @@
+task,student_id,review_prompt
+1,S0215,Check the last deadline alongside the change in study time.
+2,S0361,Check whether the strong grades hide any deadline problems.
+3,S0256,Decide if this learner needs outreach before the next assignment.
+4,S0222,Review the latest grades in light of the time spent studying.
+5,S0167,Check the last two deadlines and the most recent login count.
+6,S0009,Check whether the small improvement in marks resolves the concern.
+7,S0063,Check whether the earlier late submission still needs a response.
+8,S0090,Compare this week's activity with the previous three weeks.
+9,S0289,Establish when this learner last used the course platform.
+10,S0085,Check whether the latest missing assignment is an isolated event.
+11,S0102,Review missed sessions and assignments despite some online activity.
+12,S0041,Consider whether recent low marks warrant a manual override.
+13,S0152,Review the latest submission after the earlier missed work.
+14,S0040,Weigh the pattern of late work against the score trend.
+15,S0043,Check whether ongoing logins rule out a need for intervention.
+16,S0079,Check whether the earlier absences have persisted.
+17,S0301,Check the latest deadline after the change in grades.
+18,S0217,Review the combined effect of missed work and declining activity.
+19,S0520,Check whether the latest on-time submission resolves earlier concerns.
+20,S0318,Review whether the rebound in study time was matched by better marks.
+21,S0061,Check the last two submission statuses and this week's attendance.
+22,S0054,Count consecutive weeks with no online activity before acting.
+23,S0104,Assess whether consistent submissions mask a falling grade trend.
+24,S0046,Check for a new access issue after a high-scoring assignment.
+25,S0419,Review the recent recovery in grades before suggesting support.
+26,S0349,Check whether the lack of activity coincides with missing work.
+27,S0065,Review attendance and deadlines before responding to the low scores.
+28,S0122,Check whether the latest grade reverses the previous decline.
+29,S0032,Review recent attendance alongside two completed assignments.
+30,S0475,Check whether high study time is translating into passing grades.
