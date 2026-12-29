@@ -1,5 +1,12 @@
 # Early Alert
 
+**Problem:** An advising team can contact 40 students a week, but far more are flagged. Who comes first?  
+**What I built:** A risk ranking, a weekly outreach queue with the reason for each case, and a contact log.  
+**Result:** With the same 40 contacts, the model found 19 of 74 future cases; the next best method found 14.  
+**Data:** Synthetic: 600 generated learners.
+
+![Early Alert outreach queue](docs/screenshot.png)
+
 A weekly advising queue for a team with **40 outreach slots**. It ranks learners, explains the evidence behind each suggested action and keeps a weekly contact log.
 
 <!-- results:start -->
