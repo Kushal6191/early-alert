@@ -1,8 +1,14 @@
 """Single-advisor workspace for a synthetic university term."""
 
+import sys
+from pathlib import Path
+
 import altair as alt
 import pandas as pd
 import streamlit as st
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from data.generate import COURSES, REVIEW_WEEK, WEEKS
 from data.store import contact_history, database, log_contact, snapshot

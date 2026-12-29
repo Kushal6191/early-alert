@@ -1,5 +1,7 @@
 # Early Alert
 
+**[Try the live demo](https://kushalankush-early-alert.streamlit.app/)** (free hosting: if it is asleep, press the wake button and wait about a minute)
+
 **Problem:** An advising team can contact 40 students a week, but far more are flagged. Who comes first?  
 **What I built:** A risk ranking, a weekly outreach queue with the reason for each case, and a contact log.  
 **Result:** With the same 40 contacts, the model found 19 of 74 future cases; the next best method found 14.  
